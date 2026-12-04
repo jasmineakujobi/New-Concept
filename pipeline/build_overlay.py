@@ -55,6 +55,12 @@ def word_times(text, s, e):
         if t is None:
             t = (out[-1] + 0.14) if out else s + 0.05
         out.append(max(t, s + 0.02)); cur = out[-1] + 0.01
+    # never leave a card empty or half-built: first word lands right away, all words are up >= 0.9s before the cut
+    n_ = len(out)
+    for i in range(n_):
+        early = s + 0.12 + 0.11 * i
+        late = e - 0.9 - 0.11 * (n_ - 1 - i)
+        out[i] = max(early if i == 0 else out[i - 1] + 0.08, min(out[i], late, early + 0.9))
     return out
 
 
