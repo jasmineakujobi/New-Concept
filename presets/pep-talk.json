@@ -1,0 +1,31 @@
+{
+  "name": "pep-talk",
+  "about": "Learned from a one-take 'pep talk' Reel: no cut-aways, ONE word at a time in pale butter-yellow near the top, heavy moody vignette, near-static framing (tiny punch-ins only to hide jump cuts), and a small spaced-caps series lockup with a cross low in frame. Intimate, direct-to-camera.",
+  "zoom": [1.0, 1.05, 1.10],
+  "grade": "eq=contrast=1.08:saturation=1.04:gamma=0.96:brightness=-0.02,colorbalance=rm=0.02:gm=0.0:bm=-0.03,vignette=angle=PI/3.6",
+  "captions": {"y": 250, "max_words": 1, "stroke": 0, "pop": false},
+  "layout": {"top": 215, "header_top": 250, "card_top": 205, "lockup_top": 1650},
+  "colors": {
+    "accent": "#FEF5A8", "big": "#FEF5A8", "ink": "#ffffff", "caption": "#FEF5A8", "highlight": "#FEF5A8",
+    "stroke": "rgba(0,0,0,0)", "header": "#ffffff", "hbg": "rgba(0,0,0,.35)", "hpad": "14px 30px",
+    "hshadow": "none", "shadow": "0 3px 14px rgba(0,0,0,.45)", "lockup": "#ffffff",
+    "icon": "#1F3A2E", "icon2": "#1F3A2E", "tagbg": "#E3EADD", "tagink": "#1F3A2E",
+    "paper": "#F7F1E6", "paperink": "#1F3A2E", "paperaccent": "#9C7A2C",
+    "panel": "rgba(0,0,0,0)", "panelr": "0", "panelpad": "0"
+  },
+  "fonts": {
+    "display": "800 60px/1.15 Mont", "big": "800 110px/1 Mont", "script": "italic 600 66px/1.1 Corm", "serif": "italic 600 66px/1.1 Corm",
+    "caption": "800 78px/1.1 Mont", "header": "800 44px/1 Mont", "ui": "Inter", "callout": "800 170px/1 Mont",
+    "paper_title": "italic 700 120px/1 Corm", "paper_title2": "italic 700 150px/.9 Corm", "paper_text": "italic 600 60px/1.15 Corm",
+    "cta1": "800 42px/1.2 Mont", "cta2": "italic 700 78px/1.05 Corm", "lockup": "800 24px/1.3 Mont"
+  },
+  "font_files": [
+    {"family": "Mont", "weight": 800, "file": "montserrat-latin-800-normal.woff2"},
+    {"family": "Mont", "weight": 900, "file": "montserrat-latin-900-normal.woff2"},
+    {"family": "Corm", "weight": 700, "style": "italic", "file": "cormorant-garamond-latin-700-italic.woff2"},
+    {"family": "Corm", "weight": 600, "style": "italic", "file": "cormorant-garamond-latin-600-italic.woff2"},
+    {"family": "Inter", "weight": 800, "file": "inter-latin-800-normal.woff2"},
+    {"family": "Inter", "weight": 600, "file": "inter-latin-600-normal.woff2"}
+  ],
+  "extra_css": ".cap{text-shadow:0 2px 0 rgba(0,0,0,.18),0 4px 18px rgba(0,0,0,.45)}"
+}

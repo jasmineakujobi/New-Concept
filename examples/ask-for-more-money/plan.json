@@ -1,0 +1,34 @@
+{
+  "title": "Before You Ask For More Money",
+  "preset": "reference-green",
+  "fixes": {"change": "changed"},
+  "edit": {
+    "emphasis": [
+      {"from": "and thinking", "to": "like this"},
+      {"from": "i've been praying", "to": "about timing"},
+      {"from": "before december", "to": "ends"}
+    ]
+  },
+  "graphics": [
+    {"type": "hook", "to": "and now it's the end", "lines": [
+      {"text": "HOW TO ASK FOR", "style": "caps"},
+      {"text": "MORE MONEY", "style": "big"},
+      {"text": "without making the wrong move", "style": "script"}]},
+    {"type": "header", "text": "1. THE WAITING GAME", "from": "but i can't afford", "to": "after reviews"},
+    {"type": "reminder", "title": "Ask about my pay", "from": "after reviews", "to": "meanwhile", "rows": [
+      {"text": "After reviews", "at": "after reviews"},
+      {"text": "After the holidays", "at": "after the holidays"},
+      {"text": "After things settle down", "at": "after things settle"}]},
+    {"type": "header", "text": "2. THE EXTRA WORK", "from": "meanwhile", "to": "the extra work"},
+    {"type": "notifications", "from": "the extra work", "to": "i've been praying", "items": [
+      {"title": "Reassigned to you", "sub": "Can you take this over? Thanks!", "at": "the extra work"},
+      {"title": "Reassigned to you", "sub": "You're now the owner of this task", "at": "suddenly"},
+      {"title": "Reassigned to you", "sub": "+1 more thing on your plate", "at": "becomes yours"}]},
+    {"type": "header", "text": "3. YOUR RECEIPTS", "from": "and one thing", "to": "before december"},
+    {"type": "callout", "top": "BEFORE", "big": "DEC 31", "from": "before december", "to": "write down"},
+    {"type": "notes", "title1": "write it", "title2": "down.", "from": "write down", "to": "that's the first", "prompts": [
+      {"text": "One responsibility I took on this year:", "from": "one responsibility", "to": "this year"},
+      {"text": "What changed because I owned it?", "from": "and what changed", "to": "owned it"}]},
+    {"type": "cta", "lines": ["SAVE THIS FOR YOUR", "PAY CONVERSATION"], "from": "that's the first"}
+  ]
+}

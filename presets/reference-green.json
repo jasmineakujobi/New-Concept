@@ -1,0 +1,92 @@
+{
+  "name": "reference-green",
+  "about": "Money-green, bold Montserrat caps, Caveat handwriting, white captions with dark outline. Built from @bonsanemera's brand-deals reel (Dec 2026). This is the look of 'Before You Ask For More Money'.",
+  "zoom": [
+    1.0,
+    1.1,
+    1.2
+  ],
+  "grade": "eq=contrast=1.06:saturation=1.12:gamma=0.98,colorbalance=rm=0.025:bm=-0.03",
+  "captions": {
+    "y": 1400,
+    "max_words": 3,
+    "stroke": 9
+  },
+  "layout": {
+    "top": 215,
+    "header_top": 250,
+    "card_top": 205
+  },
+  "colors": {
+    "accent": "#4BE34B",
+    "big": "#4BE34B",
+    "ink": "#ffffff",
+    "caption": "#ffffff",
+    "highlight": "#4BE34B",
+    "stroke": "rgba(15,15,15,.92)",
+    "header": "#4BE34B",
+    "hbg": "transparent",
+    "hpad": "0",
+    "hshadow": "0 3px 0 rgba(0,0,0,.28),0 6px 22px rgba(0,0,0,.5)",
+    "shadow": "0 3px 0 rgba(0,0,0,.28),0 6px 22px rgba(0,0,0,.5)",
+    "icon": "#ff9f1a",
+    "icon2": "#3fc43f",
+    "tagbg": "#ffe9cc",
+    "tagink": "#b25a00",
+    "paper": "#fbf6ea",
+    "paperink": "#1c1c1c",
+    "paperaccent": "#1f8f2a",
+    "panel": "transparent",
+    "panelr": "0",
+    "panelpad": "0"
+  },
+  "fonts": {
+    "display": "900 96px/1 Mont",
+    "big": "900 138px/1.04 Mont",
+    "script": "700 70px/1.1 Caveat",
+    "serif": "italic 500 70px/1.1 Play",
+    "caption": "800 54px/1.15 Inter",
+    "header": "900 66px/1 Mont",
+    "ui": "Inter",
+    "callout": "900 205px/1 Mont",
+    "paper_title": "italic 500 120px/1 Play",
+    "paper_title2": "700 150px/.9 Caveat",
+    "paper_text": "700 60px/1.12 Caveat",
+    "cta1": "900 58px/1.05 Mont",
+    "cta2": "900 80px/1.05 Mont"
+  },
+  "font_files": [
+    {
+      "family": "Mont",
+      "weight": 900,
+      "file": "montserrat-latin-900-normal.woff2"
+    },
+    {
+      "family": "Mont",
+      "weight": 800,
+      "file": "montserrat-latin-800-normal.woff2"
+    },
+    {
+      "family": "Inter",
+      "weight": 800,
+      "file": "inter-latin-800-normal.woff2"
+    },
+    {
+      "family": "Inter",
+      "weight": 600,
+      "file": "inter-latin-600-normal.woff2"
+    },
+    {
+      "family": "Caveat",
+      "weight": 700,
+      "file": "caveat-latin-700-normal.woff2"
+    },
+    {
+      "family": "Play",
+      "weight": 500,
+      "style": "italic",
+      "file": "playfair-display-latin-500-italic.woff2"
+    }
+  ],
+  "extra_css": ".hk.caps,.co1,.hdr span,.cta1,.cta2{letter-spacing:-1px}.hk.big{letter-spacing:-3px}.co2{letter-spacing:-6px}.panel{max-width:none}"
+}

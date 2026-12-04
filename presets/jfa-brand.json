@@ -1,0 +1,32 @@
+{
+  "name": "jfa-brand",
+  "about": "Just Flourish Anyway brand: deep green panels, cream Montserrat caps, Cormorant Garamond italic, gold ONLY on the one *emphasis* word in the hook, sage active-word captions just under the chin.",
+  "zoom": [1.0, 1.10, 1.20],
+  "grade": "eq=contrast=1.05:saturation=1.06:gamma=0.98,colorbalance=rm=0.02:gm=0.01:bm=-0.02",
+  "captions": {"y": 1330, "max_words": 3, "stroke": 8},
+  "layout": {"top": 215, "header_top": 250, "card_top": 205},
+  "colors": {
+    "accent": "#D4B160", "big": "#F7F1E6", "ink": "#F7F1E6", "caption": "#ffffff", "highlight": "#B4C3A8",
+    "stroke": "rgba(31,58,46,.95)", "header": "#F7F1E6", "hbg": "rgba(31,58,46,.94)", "hpad": "16px 34px",
+    "hshadow": "none", "shadow": "0 4px 18px rgba(0,0,0,.25)",
+    "icon": "#1F3A2E", "icon2": "#1F3A2E", "tagbg": "#E3EADD", "tagink": "#1F3A2E",
+    "paper": "#F7F1E6", "paperink": "#1F3A2E", "paperaccent": "#9C7A2C",
+    "panel": "rgba(31,58,46,.94)", "panelr": "30px", "panelpad": "28px 44px 32px"
+  },
+  "fonts": {
+    "display": "800 60px/1.15 Mont", "big": "italic 700 124px/1 Corm", "script": "italic 600 66px/1.1 Corm", "serif": "italic 600 66px/1.1 Corm",
+    "caption": "700 50px/1.15 Mont", "header": "800 44px/1 Mont", "ui": "Inter", "callout": "italic 700 186px/1 Corm",
+    "paper_title": "italic 700 120px/1 Corm", "paper_title2": "italic 700 150px/.9 Corm", "paper_text": "italic 600 60px/1.15 Corm",
+    "cta1": "800 42px/1.2 Mont", "cta2": "italic 700 78px/1.05 Corm"
+  },
+  "font_files": [
+    {"family": "Mont", "weight": 800, "file": "montserrat-latin-800-normal.woff2"},
+    {"family": "Mont", "weight": 900, "file": "montserrat-latin-900-normal.woff2"},
+    {"family": "Corm", "weight": 700, "style": "italic", "file": "cormorant-garamond-latin-700-italic.woff2"},
+    {"family": "Corm", "weight": 600, "style": "italic", "file": "cormorant-garamond-latin-600-italic.woff2"},
+    {"family": "Corm", "weight": 700, "file": "cormorant-garamond-latin-700-normal.woff2"},
+    {"family": "Inter", "weight": 800, "file": "inter-latin-800-normal.woff2"},
+    {"family": "Inter", "weight": 600, "file": "inter-latin-600-normal.woff2"}
+  ],
+  "extra_css": ".hk.caps,.co1,.hdr span,.cta1{letter-spacing:2px}"
+}

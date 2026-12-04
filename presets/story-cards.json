@@ -1,0 +1,130 @@
+{
+  "name": "story-cards",
+  "about": "Learned from an editorial 'think like a journalist' Reel, then put in Jasmine's feed style: a static natural A-roll; a deep-green hook box at the top with cream Cormorant and gold on ONE italic word; white Montserrat sentence-case captions; and full-screen textured SAGE PAPER title cards (JA monogram, spaced-caps eyebrow, deep-green Cormorant mixing upright and italic, short rule, @JUSTFLOURISHANYWAY footer). On the cards, words appear as they're spoken, a dotted line draws from one idea to the next, and cream tiles pop in like a collage. Swap \"paper\" for paper-cream.jpg, paper-green.jpg, or paper-rust.jpg (the reference's orange).",
+  "zoom": [
+    1.0,
+    1.04,
+    1.08
+  ],
+  "grade": "eq=contrast=1.03:saturation=1.02:gamma=1.0,colorbalance=rm=0.01:bm=-0.015",
+  "paper": "paper-sage.jpg",
+  "slate_tracking": "-1px",
+  "captions": {
+    "y": 1500,
+    "max_words": 5,
+    "stroke": 0,
+    "pop": false
+  },
+  "layout": {
+    "top": 150,
+    "header_top": 250,
+    "card_top": 205,
+    "lockup_top": 1650
+  },
+  "colors": {
+    "accent": "#C9A24E",
+    "big": "#F7F1E6",
+    "ink": "#F7F1E6",
+    "caption": "#ffffff",
+    "highlight": "#ffffff",
+    "stroke": "rgba(0,0,0,0)",
+    "header": "#F7F1E6",
+    "hbg": "rgba(31,58,46,.9)",
+    "hpad": "14px 30px",
+    "hshadow": "none",
+    "shadow": "none",
+    "slink": "#1F3A2E",
+    "slaccent": "#1F3A2E",
+    "tile": "#F7F1E6",
+    "tileink": "#1F3A2E",
+    "icon": "#1F3A2E",
+    "icon2": "#1F3A2E",
+    "tagbg": "#E3EADD",
+    "tagink": "#1F3A2E",
+    "paper": "#F7F1E6",
+    "paperink": "#1F3A2E",
+    "paperaccent": "#9C7A2C",
+    "panel": "rgba(31,58,46,.96)",
+    "panelr": "22px",
+    "panelpad": "30px 46px 28px",
+    "mono": "#1F3A2E"
+  },
+  "fonts": {
+    "display": "600 56px/1.3 Corm",
+    "big": "italic 700 200px/0.82 Corm",
+    "script": "italic 600 66px/1.1 Corm",
+    "serif": "600 56px/1.3 Corm",
+    "caption": "600 46px/1.2 Mont",
+    "header": "800 44px/1 Mont",
+    "ui": "Inter",
+    "callout": "italic 700 186px/1 Corm",
+    "paper_title": "italic 700 120px/1 Corm",
+    "paper_title2": "italic 700 150px/.9 Corm",
+    "paper_text": "italic 600 60px/1.15 Corm",
+    "cta1": "600 40px/1.2 Inter",
+    "cta2": "italic 700 90px/1 Corm",
+    "slate": "600 138px/0.98 Corm",
+    "slate_it": "italic 600 138px/0.98 Corm",
+    "label": "italic 600 64px/1.1 Corm",
+    "tile": "italic 600 70px/1 Corm",
+    "tnum": "600 24px/1 Mont",
+    "eyebrow": "600 28px/1.2 Mont",
+    "mono": "italic 600 56px/1 Corm"
+  },
+  "font_files": [
+    {
+      "family": "Mont",
+      "weight": 800,
+      "file": "montserrat-latin-800-normal.woff2"
+    },
+    {
+      "family": "Corm",
+      "weight": 700,
+      "style": "italic",
+      "file": "cormorant-garamond-latin-700-italic.woff2"
+    },
+    {
+      "family": "Corm",
+      "weight": 600,
+      "style": "italic",
+      "file": "cormorant-garamond-latin-600-italic.woff2"
+    },
+    {
+      "family": "Corm",
+      "weight": 700,
+      "file": "cormorant-garamond-latin-700-normal.woff2"
+    },
+    {
+      "family": "Corm",
+      "weight": 600,
+      "file": "cormorant-garamond-latin-600-normal.woff2"
+    },
+    {
+      "family": "Inter",
+      "weight": 800,
+      "file": "inter-latin-800-normal.woff2"
+    },
+    {
+      "family": "Inter",
+      "weight": 600,
+      "file": "inter-latin-600-normal.woff2"
+    },
+    {
+      "family": "Mont",
+      "weight": 600,
+      "file": "montserrat-latin-600-normal.woff2"
+    },
+    {
+      "family": "Corm",
+      "weight": 600,
+      "file": "cormorant-garamond-latin-600-normal.woff2"
+    }
+  ],
+  "extra_css": ".cap{letter-spacing:0;text-shadow:0 2px 3px rgba(0,0,0,.35),0 4px 18px rgba(0,0,0,.45)} .hook em{font-style:italic;color:var(--accent)} .hk.serif{margin:0;text-shadow:none} .hook .panel:after{content:'';display:block;width:80px;height:2px;background:#F7F1E6;opacity:.8;margin:20px auto 0} .panel{max-width:1010px} .tile{border-radius:20px;box-shadow:0 14px 34px rgba(31,58,46,.22)} .tnum{letter-spacing:5px;opacity:.7} .pl1,.pl2{letter-spacing:0} .lbh{display:none}",
+  "tile_tilt": 0,
+  "card_brand": {
+    "mono": "JA",
+    "handle": "@JUSTFLOURISHANYWAY",
+    "rule": true
+  }
+}

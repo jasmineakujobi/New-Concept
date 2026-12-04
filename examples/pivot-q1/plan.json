@@ -1,0 +1,164 @@
+{
+ "preset": "story-cards",
+ "fixes": {
+  "-in": "or",
+  "-two": "two",
+  "peak": "pique",
+  "feel": "fill",
+  "hope": "helped",
+  "X": ""
+ },
+ "edit": {
+  "remove": [
+   [
+    61.3,
+    98.9
+   ]
+  ],
+  "emphasis": []
+ },
+ "graphics": [
+  {
+   "type": "hook",
+   "to": "instead of wasting",
+   "lines": [
+    {
+     "text": "As we prepare for quarter one,",
+     "style": "serif"
+    },
+    {
+     "text": "how are you preparing for your *pivot*?",
+     "style": "serif"
+    }
+   ]
+  },
+  {
+   "type": "slate",
+   "from": "take the time to study",
+   "to": {
+    "phrase": "study the market",
+    "edge": "end"
+   },
+   "hold": 0.35,
+   "lines": [
+    "take the time",
+    "~to study the market"
+   ],
+   "eyebrow": "before you pivot"
+  },
+  {
+   "type": "slate",
+   "from": "first scouting the work",
+   "to": {
+    "phrase": "scouting the work",
+    "edge": "end"
+   },
+   "hold": 0.4,
+   "lines": [
+    "scouting",
+    "~the work"
+   ],
+   "eyebrow": "step one"
+  },
+  {
+   "type": "path",
+   "from": "and how did your experience",
+   "to": {
+    "phrase": "that gap",
+    "edge": "end"
+   },
+   "at2": "that gap",
+   "hold": 0.45,
+   "labels": [
+    "your experience",
+    "that gap"
+   ],
+   "eyebrow": "where you fit"
+  },
+  {
+   "type": "slate",
+   "from": "two i would understand",
+   "to": {
+    "phrase": "value most",
+    "edge": "end"
+   },
+   "hold": 0.3,
+   "lines": [
+    "what companies",
+    "~value most"
+   ],
+   "eyebrow": "step two"
+  },
+  {
+   "type": "labels",
+   "from": "increasing income",
+   "to": {
+    "phrase": "reducing risk",
+    "edge": "end"
+   },
+   "hold": 0.6,
+   "items": [
+    {
+     "text": "increasing income",
+     "at": "increasing income"
+    },
+    {
+     "text": "protecting income",
+     "at": "protecting income"
+    },
+    {
+     "text": "better efficiencies",
+     "at": "creating better efficiencies"
+    },
+    {
+     "text": "reducing risk",
+     "at": "reducing risk"
+    }
+   ],
+   "eyebrow": "what companies value"
+  },
+  {
+   "type": "slate",
+   "from": "and three",
+   "to": {
+    "phrase": "document your wins",
+    "edge": "end"
+   },
+   "hold": 0.35,
+   "lines": [
+    "document",
+    "~your wins"
+   ],
+   "eyebrow": "step three"
+  },
+  {
+   "type": "slate",
+   "from": "you are staging your house",
+   "to": {
+    "phrase": "staging your house",
+    "edge": "end"
+   },
+   "hold": 0.35,
+   "lines": [
+    "you're staging",
+    "~your house"
+   ],
+   "eyebrow": "think of it like this"
+  },
+  {
+   "type": "path",
+   "from": "to view your story",
+   "to": {
+    "phrase": "which is the employer",
+    "edge": "end"
+   },
+   "at2": "the best buyer",
+   "hold": 0.4,
+   "labels": [
+    "your story",
+    "the best buyer"
+   ],
+   "eyebrow": "your resume + linkedin"
+  }
+ ]
+}
