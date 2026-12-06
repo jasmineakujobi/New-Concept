@@ -1,0 +1,344 @@
+{
+ "preset": "editorial-type",
+ "fixes": {
+  "-in": "or",
+  "-two": "two",
+  "peak": "pique",
+  "feel": "fill",
+  "hope": "helped",
+  "X": ""
+ },
+ "edit": {
+  "remove": [
+   [
+    61.3,
+    98.9
+   ]
+  ],
+  "emphasis": [
+   {
+    "from": "instead of wasting energy",
+    "to": "this market is trash"
+   },
+   {
+    "from": "and three",
+    "to": "document your wins"
+   },
+   {
+    "from": "to the best buyer",
+    "to": "the employer"
+   }
+  ]
+ },
+ "graphics": [
+  {
+   "type": "type",
+   "from": "as we prepare",
+   "to": {
+    "phrase": "quarter one",
+    "edge": "end"
+   },
+   "hold": 0.4,
+   "lines": [
+    {
+     "text": "as we prepare for",
+     "style": "small"
+    },
+    {
+     "text": "quarter one",
+     "style": "huge"
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "from": "how are you preparing",
+   "to": {
+    "phrase": "your pivot",
+    "edge": "end"
+   },
+   "hold": 0.4,
+   "lines": [
+    {
+     "text": "how are you preparing for",
+     "style": "small"
+    },
+    {
+     "text": "your *pivot*",
+     "style": "script"
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "from": "this market is trash",
+   "to": {
+    "phrase": "is trash",
+    "edge": "end"
+   },
+   "hold": 0.3,
+   "lines": [
+    {
+     "text": "this market",
+     "style": "caps"
+    },
+    {
+     "text": "is trash",
+     "style": "script"
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "from": "take the time to study",
+   "to": {
+    "phrase": "study the market",
+    "edge": "end"
+   },
+   "hold": 0.3,
+   "lines": [
+    {
+     "text": "take the time to",
+     "style": "small"
+    },
+    {
+     "text": "study",
+     "style": "script"
+    },
+    {
+     "text": "the market",
+     "style": "serif"
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "from": "three things",
+   "to": {
+    "phrase": "three things",
+    "edge": "end"
+   },
+   "hold": 0.3,
+   "lines": [
+    {
+     "text": "three",
+     "style": "huge"
+    },
+    {
+     "text": "things",
+     "style": "script"
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "from": "first scouting the work",
+   "to": {
+    "phrase": "scouting the work",
+    "edge": "end"
+   },
+   "hold": 0.4,
+   "lines": [
+    {
+     "text": "first",
+     "style": "caps"
+    },
+    {
+     "text": "scouting the work",
+     "style": "script"
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "from": "top dollar",
+   "to": {
+    "phrase": "top dollar",
+    "edge": "end"
+   },
+   "hold": 0.3,
+   "lines": [
+    {
+     "text": "top",
+     "style": "small"
+    },
+    {
+     "text": "dollar",
+     "style": "huge"
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "from": "experience fill that gap",
+   "to": {
+    "phrase": "fill that gap",
+    "edge": "end"
+   },
+   "hold": 0.4,
+   "lines": [
+    {
+     "text": "fill",
+     "style": "script"
+    },
+    {
+     "text": "that gap",
+     "style": "serif"
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "from": "what companies really value",
+   "to": {
+    "phrase": "value most",
+    "edge": "end"
+   },
+   "hold": 0.3,
+   "lines": [
+    {
+     "text": "two",
+     "style": "caps"
+    },
+    {
+     "text": "what companies",
+     "style": "serif"
+    },
+    {
+     "text": "value most",
+     "style": "script"
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "from": "increasing income",
+   "to": {
+    "phrase": "reducing risk",
+    "edge": "end"
+   },
+   "hold": 0.5,
+   "lines": [
+    {
+     "text": "increasing income",
+     "style": "small"
+    },
+    {
+     "text": "protecting income",
+     "style": "small"
+    },
+    {
+     "text": "efficiencies",
+     "style": "script"
+    },
+    {
+     "text": "reducing risk",
+     "style": "caps"
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "from": "and three",
+   "to": {
+    "phrase": "document your wins",
+    "edge": "end"
+   },
+   "hold": 0.4,
+   "lines": [
+    {
+     "text": "and three",
+     "style": "caps"
+    },
+    {
+     "text": "document",
+     "style": "huge"
+    },
+    {
+     "text": "your wins",
+     "style": "script"
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "from": "what metric",
+   "to": {
+    "phrase": "what metric",
+    "edge": "end"
+   },
+   "hold": 0.3,
+   "lines": [
+    {
+     "text": "what",
+     "style": "small"
+    },
+    {
+     "text": "metric",
+     "style": "script"
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "from": "you are staging your house",
+   "to": {
+    "phrase": "staging your house",
+    "edge": "end"
+   },
+   "hold": 0.3,
+   "lines": [
+    {
+     "text": "you are",
+     "style": "small"
+    },
+    {
+     "text": "staging",
+     "style": "script"
+    },
+    {
+     "text": "your house",
+     "style": "serif"
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "from": "the best buyer",
+   "to": {
+    "phrase": "the employer",
+    "edge": "end"
+   },
+   "hold": 0.4,
+   "lines": [
+    {
+     "text": "the best buyer",
+     "style": "script"
+    },
+    {
+     "text": "the employer",
+     "style": "caps"
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "from": "like and follow",
+   "to": {
+    "phrase": "for more",
+    "edge": "end"
+   },
+   "hold": 0.5,
+   "lines": [
+    {
+     "text": "like and follow",
+     "style": "script"
+    },
+    {
+     "text": "for more",
+     "style": "small"
+    }
+   ]
+  }
+ ]
+}

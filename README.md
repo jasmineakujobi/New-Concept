@@ -41,6 +41,7 @@ Every graphic is anchored to **words you say**, never to seconds, so a re-edit n
 | `slate` | full-screen textured paper title card; words appear as spoken | `lines` (start a line with `~` for italic), `eyebrow`, `from, to, hold` |
 | `path` | paper card with a dotted line drawing from one label to another | `labels: [top, bottom], at2` (when the 2nd label appears), `eyebrow, from, to, hold` |
 | `labels` | paper card, numbered tiles pop in as each is said (collage) | `items: [{text, at}], eyebrow, from, to, hold` |
+| `type` | editorial kinetic type over the speaker; each word lands as spoken | `lines: [{text, style: small|serif|huge|script|caps}], from, to, hold` |
 | `lockup` | small persistent series brand bug | `lines: [top, bottom], from, to` |
 
 A `fixes` entry mapped to `""` drops a misheard word, and words inside `edit.remove` never show as captions.
@@ -52,6 +53,7 @@ See `examples/ask-for-more-money/plan.json`.
 - `presets/jfa-brand.json` (**default**): deep-green panels, cream Montserrat caps, Cormorant Garamond italic, gold only on the one emphasis word, sage active-word captions just under the chin.
 - `presets/reference-green.json`: the money-green look of the first Reel.
 - `presets/story-cards.json`: editorial, in your feed's style. A deep-green hook box, sage paper title cards (JA monogram, eyebrow, @handle), dotted-line and tile cards, and white sentence-case captions. Example: `examples/pivot-q1`.
+- `presets/editorial-type.json`: elegant cream kinetic type across the chest (Cormorant + Allura script), small serif captions between moments, and a soft muted grade. Example: `examples/pivot-q1-editorial`.
 - `presets/pep-talk.json`: one word at a time in butter-yellow at the top, a moody vignette, near-static framing, and a series lockup.
 - A new look = a new preset file. See `MASTER_PROMPT.md` → Prompt C.
 

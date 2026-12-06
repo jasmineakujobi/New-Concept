@@ -1,0 +1,105 @@
+{
+  "name": "editorial-type",
+  "about": "Learned from a personal-brand 'content for alignment' Reel: elegant cream kinetic typography over the chest, mixing big serif, flowing script, spaced caps and small italic. It builds word by word exactly as spoken, and each key phrase gets its own layout. Between phrases, only small serif captions show. Wide/close framing changes on cuts; soft, muted, warm grade. On brand: cream type, Cormorant + Allura script, gold only on the hook word.",
+  "zoom": [
+    1.0,
+    1.1,
+    1.18
+  ],
+  "grade": "eq=contrast=0.97:saturation=0.88:gamma=1.02:brightness=0.01,colorbalance=rm=0.015:gm=0.005:bm=-0.01,curves=all='0/0.04 1/0.98'",
+  "captions": {
+    "y": 1215,
+    "max_words": 4,
+    "stroke": 0,
+    "pop": false
+  },
+  "layout": {
+    "top": 215,
+    "header_top": 250,
+    "card_top": 205,
+    "type_top": 1175
+  },
+  "colors": {
+    "accent": "#D4B160",
+    "big": "#F7F1E6",
+    "ink": "#F7F1E6",
+    "caption": "#F7F1E6",
+    "highlight": "#F7F1E6",
+    "stroke": "rgba(0,0,0,0)",
+    "header": "#F7F1E6",
+    "hbg": "rgba(31,58,46,.9)",
+    "hpad": "14px 30px",
+    "hshadow": "none",
+    "shadow": "0 2px 24px rgba(0,0,0,.35)",
+    "tyink": "#F7F1E6",
+    "icon": "#1F3A2E",
+    "icon2": "#1F3A2E",
+    "tagbg": "#E3EADD",
+    "tagink": "#1F3A2E",
+    "paper": "#F7F1E6",
+    "paperink": "#1F3A2E",
+    "paperaccent": "#9C7A2C",
+    "panel": "rgba(0,0,0,0)",
+    "panelr": "0",
+    "panelpad": "0"
+  },
+  "fonts": {
+    "display": "600 60px/1.1 Corm",
+    "big": "600 120px/1 Corm",
+    "script": "400 120px/0.9 Allura",
+    "serif": "600 70px/1.1 Corm",
+    "caption": "italic 600 44px/1.15 Corm",
+    "header": "800 44px/1 Mont",
+    "ui": "Inter",
+    "callout": "600 186px/1 Corm",
+    "paper_title": "italic 700 120px/1 Corm",
+    "paper_title2": "italic 700 150px/.9 Corm",
+    "paper_text": "italic 600 60px/1.15 Corm",
+    "cta1": "600 40px/1.2 Mont",
+    "cta2": "400 110px/1 Allura",
+    "ty_small": "italic 600 48px/1.1 Corm",
+    "ty_serif": "600 96px/0.95 Corm",
+    "ty_huge": "600 176px/0.82 Corm",
+    "ty_script": "400 150px/0.85 Allura",
+    "ty_caps": "600 58px/1.15 Corm"
+  },
+  "font_files": [
+    {
+      "family": "Mont",
+      "weight": 600,
+      "file": "montserrat-latin-600-normal.woff2"
+    },
+    {
+      "family": "Mont",
+      "weight": 800,
+      "file": "montserrat-latin-800-normal.woff2"
+    },
+    {
+      "family": "Corm",
+      "weight": 600,
+      "file": "cormorant-garamond-latin-600-normal.woff2"
+    },
+    {
+      "family": "Corm",
+      "weight": 600,
+      "style": "italic",
+      "file": "cormorant-garamond-latin-600-italic.woff2"
+    },
+    {
+      "family": "Corm",
+      "weight": 700,
+      "file": "cormorant-garamond-latin-700-normal.woff2"
+    },
+    {
+      "family": "Allura",
+      "weight": 400,
+      "file": "allura-latin-400-normal.woff2"
+    },
+    {
+      "family": "Inter",
+      "weight": 600,
+      "file": "inter-latin-600-normal.woff2"
+    }
+  ],
+  "extra_css": ".cap{opacity:.9;text-shadow:0 2px 14px rgba(0,0,0,.45)} .ty em{color:var(--accent);font-style:inherit}"
+}

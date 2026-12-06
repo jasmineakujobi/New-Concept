@@ -13,7 +13,7 @@ Clip: [Google Drive link, or "the newest file in JFA Reels / 1 Raw Footage"]
 Topic / goal: [e.g. asking for a raise before year-end; goal: Nurture]
 Content Studio idea: [title of the approved idea, if there is one]
 CTA: [e.g. Save this for your pay conversation / Comment RAISE / Link in bio]
-Preset: [jfa-brand | story-cards | pep-talk | reference-green | another preset name]
+Preset: [jfa-brand | story-cards | editorial-type | pep-talk | reference-green | another preset name]
 Anything off-limits: [names, numbers, places to avoid]
 
 Show me the storyboard before you render. Then send me final.mp4, the contact sheet, and the Instagram caption.

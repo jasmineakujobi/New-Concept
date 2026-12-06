@@ -43,7 +43,7 @@ blocks, js, n = [], [], [0]
 HIDE = []          # full-screen card windows: no captions while a card covers the picture
 
 
-def word_times(text, s, e):
+def word_times(text, s, e, strict=False):
     """time each word of a card line to when it is spoken (inside s..e), else a gentle stagger"""
     from common import norm
     out, cur, k = [], s, 0
@@ -55,6 +55,8 @@ def word_times(text, s, e):
         if t is None:
             t = (out[-1] + 0.14) if out else s + 0.05
         out.append(max(t, s + 0.02)); cur = out[-1] + 0.01
+    if strict:
+        return out
     # never leave a card empty or half-built: first word lands right away, all words are up >= 0.9s before the cut
     n_ = len(out)
     for i in range(n_):
@@ -208,6 +210,23 @@ for g in plan.get("graphics", []):
         clip(cid, s, e, f'<div class="paperbg"></div>{brand_bits(g.get("eyebrow", ""))}{head}{"".join(tiles)}', "slate")
         js.append(f'tl.fromTo("#{cid} .paperbg, #{cid} .lbh",{{opacity:0}},{{opacity:1,duration:0.1}},{s:.3f});')
         js.append(f'tl.to("#{cid}",{{opacity:0,duration:0.1}},{e - 0.1:.3f});')
+    elif k == "type":
+        # editorial kinetic type over the speaker: mixed serif / script / caps / small lines, each word lands as it's spoken
+        s, e = span(g); e = min(DUR, e + g.get("hold", 0.35))
+        cid = uid("ty"); HIDE.append((s, e))
+        rows, i = [], 0
+        for li, ln in enumerate(g["lines"]):
+            ts = word_times(ln["text"], s, e, strict=True)
+            ws = []
+            for tok, t in zip(ln["text"].split(), ts):
+                ws.append(f'<span class="wd" id="{cid}w{i}">{rich(tok)}</span>')
+                st = ln.get("style", "serif")
+                frm = "{opacity:0,y:24,filter:'blur(6px)'}" if st != "script" else "{opacity:0,x:-30,filter:'blur(4px)'}"
+                js.append(f'tl.fromTo("#{cid}w{i}",{frm},{{opacity:1,y:0,x:0,filter:"blur(0px)",duration:0.28,ease:"power2.out"}},{t:.3f});')
+                i += 1
+            rows.append(f'<div class="tyl {ln.get("style", "serif")}">{" ".join(ws)}</div>')
+        clip(cid, s, e, "".join(rows), "ty")
+        js.append(f'tl.to("#{cid}",{{opacity:0,filter:"blur(6px)",duration:0.22}},{e - 0.22:.3f});')
     elif k == "lockup":
         # small persistent series lockup (brand bug): top line, rule + mark, bottom line
         s, e = span(g)
@@ -238,6 +257,9 @@ for ci, ch in enumerate(chunks):
     s = ch[0]["s"]
     nxt_s = chunks[ci + 1][0]["s"] if ci + 1 < len(chunks) else DUR
     e = min(nxt_s, ch[-1]["e"] + 0.45, DUR)
+    for a_, b_ in HIDE:                       # a caption never runs into a full-screen card / type moment
+        if s < a_ < e:
+            e = a_
     spans = []
     for wi, w in enumerate(ch):
         spans.append(f'<span id="w{ci}_{wi}">{esc(w["w"].strip(".,"))}</span>')
@@ -327,6 +349,12 @@ em{{font-style:inherit;color:var(--accent)}}
 .cbe{{position:absolute;top:215px;width:1080px;text-align:center}}.cbe2{{margin-bottom:34px}}
 .cbr{{width:90px;height:3px;background:currentColor;margin:46px auto 0;opacity:.9}}
 .cbh{{position:absolute;bottom:120px;width:1080px;text-align:center;font:{F.get('eyebrow', '600 28px/1.2 Mont')};font-size:24px;letter-spacing:7px;opacity:.85}}
+.ty{{left:0;width:1080px;top:{L.get('type_top', 1080)}px;text-align:center;color:var(--tyink, #fff);z-index:25;text-shadow:0 2px 24px rgba(0,0,0,.35)}}
+.tyl.small{{font:{F.get('ty_small', 'italic 600 46px/1.1 Corm')}}}
+.tyl.serif{{font:{F.get('ty_serif', '600 92px/0.95 Corm')}}}
+.tyl.huge{{font:{F.get('ty_huge', '600 200px/0.82 Corm')};letter-spacing:-4px}}
+.tyl.script{{font:{F.get('ty_script', '400 150px/0.85 Allura')};margin:-6px 0 -10px}}
+.tyl.caps{{font:{F.get('ty_caps', '600 60px/1.1 Corm')};letter-spacing:6px;text-transform:uppercase}}
 {P.get('extra_css', '')}
 """
 doc = f"""<!doctype html>

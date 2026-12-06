@@ -120,12 +120,13 @@ def mp(x):
 
 fixes = plan.get("fixes", {})
 ow = []
-def kept(x):
-    return any(sh["A"] - 0.15 <= x <= sh["A"] + sh["n"] / FPS + 0.15 for sh in shots)
+def kept(a, b):
+    """True if the word [a, b] overlaps kept footage by >= 60 ms (whisper often stretches words over pauses)"""
+    return any(min(b, sh["A"] + sh["n"] / FPS) - max(a, sh["A"]) >= 0.06 for sh in shots)
 
 
 for w in words_src:
-    if not kept((w["s"] + w["e"]) / 2):   # word was cut (edit.remove / retake): no caption for it
+    if not kept(w["s"], w["e"]):   # word was cut (edit.remove / retake): no caption for it
         continue
     a, b = mp(w["s"]), mp(w["e"])
     if b <= a + 0.05:
