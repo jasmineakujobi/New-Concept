@@ -60,6 +60,24 @@ for ca, cb in ed.get("remove", []):
             if cb < b: nxt.append([cb, b])
     merged = nxt
 
+# drop pieces with no speech in them (rustles, breaths, mic bumps between takes)
+if ed.get("drop_wordless", True):
+    merged = [[a, b] for a, b in merged if any(a - 0.05 <= (w["s"] + w["e"]) / 2 <= b + 0.05 for w in words)]
+
+# intentional silences: keep `keep` seconds of the pause after a phrase, e.g. {"after": "finish well", "keep": 3.5}
+from common import find_phrase
+for bt in ed.get("beats", []):
+    try:
+        i, j = find_phrase(words, bt["after"], bt.get("min_t", 0.0))
+    except KeyError as ex:
+        raise SystemExit(f"beat: {ex}")
+    t = words[j]["e"]
+    for k, (a, b) in enumerate(merged):
+        if a - 0.05 <= t <= b + 0.6:
+            nxt_a = merged[k + 1][0] if k + 1 < len(merged) else dur
+            merged[k][1] = max(b, min(t + bt["keep"], nxt_a, dur))
+            break
+
 # ---- active picture (baked-in black bars) ----
 log = subprocess.run(["ffmpeg", "-ss", str(first), "-i", src, "-t", "20", "-vf", "cropdetect=24:2:0", "-f", "null", "-"],
                      capture_output=True, text=True).stderr

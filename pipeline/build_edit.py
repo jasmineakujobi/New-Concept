@@ -122,7 +122,8 @@ fixes = plan.get("fixes", {})
 ow = []
 def kept(a, b):
     """True if the word [a, b] overlaps kept footage by >= 60 ms (whisper often stretches words over pauses)"""
-    return any(min(b, sh["A"] + sh["n"] / FPS) - max(a, sh["A"]) >= 0.06 for sh in shots)
+    need = min(0.06, max(0.01, (b - a) * 0.5))
+    return any(min(b, sh["A"] + sh["n"] / FPS) - max(a, sh["A"]) >= need for sh in shots)
 
 
 for w in words_src:
@@ -135,6 +136,9 @@ for w in words_src:
     core = txt.strip(".,?!")
     if core in fixes:
         txt = txt.replace(core, fixes[core])
+    for fa in plan.get("fix_at", []):        # one-off fix for a single word: {"at": source_seconds, "to": "His"}
+        if abs(w["s"] - fa["at"]) < 0.15:
+            txt = fa["to"]
     if not txt.strip(".,?! "):          # a fix to "" drops a misheard word from the captions
         continue
     ow.append({"w": txt, "s": round(a, 3), "e": round(b, 3)})

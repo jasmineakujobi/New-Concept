@@ -276,7 +276,7 @@ for ci, ch in enumerate(chunks):
 F = P["fonts"]
 fontfaces = "".join(f"@font-face{{font-family:'{f['family']}';font-weight:{f['weight']};font-style:{f.get('style', 'normal')};src:url(assets/{f['file']})}}" for f in P["font_files"])
 vars_ = ";".join(f"--{k}:{v}" for k, v in C.items())
-L = P.get("layout", {})
+L = {**P.get("layout", {}), **plan.get("layout", {})}   # a plan can nudge placement for one video
 CSS = f"""{fontfaces}
 :root{{{vars_};--sh:0 3px 0 rgba(0,0,0,.28),0 6px 22px rgba(0,0,0,.5)}}
 *{{margin:0;padding:0;box-sizing:border-box}}
