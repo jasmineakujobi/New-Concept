@@ -51,6 +51,22 @@ for s in segs:
         shots.append({"a": a + pts[j] - t0, "b": a + pts[j + 1] - t0, "t0": pts[j]})
     t = t1
 
+# ---- cut rhythm: break long takes into ~N-second shots at word gaps (one-camera stand-in for fast B-roll cutting) ----
+MAXS = ed.get("max_shot", P.get("max_shot"))
+if MAXS:
+    gaps = sorted((words_src[i]["e"] + words_src[i + 1]["s"]) / 2 for i in range(len(words_src) - 1))
+    out = []
+    for sh in shots:
+        a, b, t0 = sh["a"], sh["b"], sh["t0"]
+        while b - a > MAXS * 1.5:
+            cand = [g for g in gaps if a + MAXS * 0.7 <= g <= min(b - 0.6, a + MAXS * 1.4)]
+            if not cand:
+                break
+            g = min(cand, key=lambda x: abs(x - (a + MAXS)))
+            out.append({"a": a, "b": g, "t0": t0}); t0 += g - a; a = g
+        out.append({"a": a, "b": b, "t0": t0})
+    shots = out
+
 Z = ed.get("zoom", P.get("zoom", [1.0, 1.10, 1.20]))   # [wide, tight, emphasis]
 alt = 1 if ed.get("open_tight", True) else 0
 for sh in shots:

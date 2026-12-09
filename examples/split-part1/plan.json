@@ -1,0 +1,20 @@
+{
+ "preset": "title-minimal",
+ "fix_at": [
+  {"at": 28.74, "to": "non-negotiables"},
+  {"at": 29.1, "to": ""},
+  {"at": 93.02, "to": "planted"}
+ ],
+ "edit": {
+  "remove": [[96.0, 210]],
+  "emphasis": [
+   {"from": "know that you are worthy", "to": "worthy of more"}
+  ]
+ },
+ "graphics": [
+  {"type": "hook", "from": 0, "to": {"phrase": "healthier state", "edge": "end"},
+   "lines": [{"text": "SURVIVAL MODE", "style": "caps"}, {"text": "to *abundance*", "style": "serif"}]},
+  {"type": "cta", "from": {"phrase": "prepare you for the next step", "edge": "start"},
+   "lines": ["part 2 is for my believers", "follow for part 2"]}
+ ]
+}

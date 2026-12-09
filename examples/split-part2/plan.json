@@ -1,0 +1,19 @@
+{
+ "preset": "title-minimal",
+ "fix_at": [
+  {"at": 111.94, "to": "you're"}
+ ],
+ "edit": {
+  "remove": [[0, 96.0]],
+  "emphasis": [
+   {"from": "we are his soldiers", "to": "on the ground"},
+   {"from": "goes hand in hand", "to": "hand in hand"}
+  ]
+ },
+ "graphics": [
+  {"type": "hook", "from": {"phrase": "and for all my believers", "edge": "start"}, "to": {"phrase": "believers of christ", "edge": "end"},
+   "lines": [{"text": "YOUR FAITH", "style": "caps"}, {"text": "at *work*", "style": "serif"}]},
+  {"type": "cta", "from": {"phrase": "so follow for more", "edge": "start"},
+   "lines": ["building yourself up, personally + professionally", "follow for more"]}
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "name": "title-minimal",
+ "about": "Learned from a cinematic voice-over Reel: a two-tier title lockup at the top for the first seconds (heavy sans caps over a light serif caps line), then nothing but small lowercase 2-3 word captions, plain white, no box, no highlight, centred low. Rapid cutting (~every 2 s) - on one-camera footage done with max_shot punch-in changes at word gaps. Warm natural grade. On brand: cream type, Montserrat + Cormorant, gold only on the hook word.",
+ "zoom": [
+  1.0,
+  1.12,
+  1.2
+ ],
+ "grade": "eq=contrast=1.02:saturation=0.95:gamma=1.0,colorbalance=rm=0.02:gm=0.005:bm=-0.015,curves=all='0/0.03 1/0.98'",
+ "captions": {
+  "y": 1390,
+  "max_words": 3,
+  "stroke": 0,
+  "pop": false
+ },
+ "layout": {
+  "top": 190,
+  "header_top": 250,
+  "card_top": 205,
+  "type_top": 1175
+ },
+ "colors": {
+  "accent": "#D4B160",
+  "big": "#F7F1E6",
+  "ink": "#F7F1E6",
+  "caption": "#F7F1E6",
+  "highlight": "#F7F1E6",
+  "stroke": "rgba(0,0,0,0)",
+  "header": "#F7F1E6",
+  "hbg": "rgba(31,58,46,.9)",
+  "hpad": "14px 30px",
+  "hshadow": "none",
+  "shadow": "0 2px 18px rgba(0,0,0,.38)",
+  "tyink": "#F7F1E6",
+  "icon": "#1F3A2E",
+  "icon2": "#1F3A2E",
+  "tagbg": "#E3EADD",
+  "tagink": "#1F3A2E",
+  "paper": "#F7F1E6",
+  "paperink": "#1F3A2E",
+  "paperaccent": "#9C7A2C",
+  "panel": "rgba(0,0,0,0)",
+  "panelr": "0",
+  "panelpad": "0"
+ },
+ "fonts": {
+  "display": "800 96px/1 Mont",
+  "big": "600 120px/1 Corm",
+  "script": "400 120px/0.9 Allura",
+  "serif": "600 92px/1 Corm",
+  "caption": "700 46px/1.15 Mont",
+  "header": "800 44px/1 Mont",
+  "ui": "Inter",
+  "callout": "600 186px/1 Corm",
+  "paper_title": "italic 700 120px/1 Corm",
+  "paper_title2": "italic 700 150px/.9 Corm",
+  "paper_text": "italic 600 60px/1.15 Corm",
+  "cta1": "700 40px/1.25 Mont",
+  "cta2": "600 84px/1.05 Corm",
+  "ty_small": "italic 600 48px/1.1 Corm",
+  "ty_serif": "600 96px/0.95 Corm",
+  "ty_huge": "600 176px/0.82 Corm",
+  "ty_script": "400 150px/0.85 Allura",
+  "ty_caps": "600 58px/1.15 Corm"
+ },
+ "font_files": [
+  {
+   "family": "Mont",
+   "weight": 700,
+   "file": "montserrat-latin-700-normal.woff2"
+  },
+  {
+   "family": "Mont",
+   "weight": 800,
+   "file": "montserrat-latin-800-normal.woff2"
+  },
+  {
+   "family": "Corm",
+   "weight": 600,
+   "file": "cormorant-garamond-latin-600-normal.woff2"
+  },
+  {
+   "family": "Corm",
+   "weight": 600,
+   "style": "italic",
+   "file": "cormorant-garamond-latin-600-italic.woff2"
+  },
+  {
+   "family": "Allura",
+   "weight": 400,
+   "file": "allura-latin-400-normal.woff2"
+  },
+  {
+   "family": "Inter",
+   "weight": 600,
+   "file": "inter-latin-600-normal.woff2"
+  }
+ ],
+ "extra_css": ".cap{text-transform:lowercase;letter-spacing:-.5px;text-shadow:0 1px 2px rgba(0,0,0,.35),0 3px 14px rgba(0,0,0,.4)} .hk.caps{letter-spacing:-1px} .hk.serif{text-transform:uppercase;letter-spacing:6px;margin-top:2px} .cta1{text-transform:lowercase} .cta2{text-transform:uppercase;letter-spacing:5px;margin-top:6px}",
+ "max_shot": 2.0
+}
