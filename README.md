@@ -55,6 +55,7 @@ See `examples/ask-for-more-money/plan.json`.
 - `presets/story-cards.json`: editorial, in your feed's style. A deep-green hook box, sage paper title cards (JA monogram, eyebrow, @handle), dotted-line and tile cards, and white sentence-case captions. Example: `examples/pivot-q1`.
 - `presets/editorial-type.json`: elegant cream kinetic type across the chest (Cormorant + Allura script), small serif captions between moments, and a soft muted grade. Example: `examples/pivot-q1-editorial`.
 - `presets/title-minimal.json`: a two-tier title at the top for the opening seconds (heavy sans caps over light serif caps), then only tiny lowercase 2-3 word captions, with framing changes about every 2 s (`max_shot`). Examples: `examples/split-part1` and `examples/split-part2` (one recording split into two Reels with `edit.remove`).
+- `presets/proof-points.json`: a 3-tier hook (bold caps / huge gold word / Allura line), numbered sage section headers held at the top over each point, white NOTES cards that pop in row by row as the list is spoken, cream captions low-centre, near-static framing, a small follow CTA at the top at the end. Example: `examples/split-part1-proof-points`.
 - Any plan can set `edit.max_shot` (seconds) to cut long takes into shorter shots at word gaps.
 - `presets/pep-talk.json`: one word at a time in butter-yellow at the top, a moody vignette, near-static framing, and a series lockup.
 - A new look = a new preset file. See `MASTER_PROMPT.md` → Prompt C.

@@ -1,0 +1,35 @@
+{
+ "title": "How to pivot into abundance (Part 1, proof-points format)",
+ "preset": "proof-points",
+ "fix_at": [
+  {"at": 28.74, "to": "non-negotiables."},
+  {"at": 29.1, "to": ""},
+  {"at": 93.02, "to": "planted"}
+ ],
+ "edit": {
+  "remove": [[96.0, 210]],
+  "emphasis": [
+   {"from": "know that you are worthy", "to": "worthy of more"}
+  ]
+ },
+ "graphics": [
+  {"type": "hook", "from": 0, "to": "we get to choose",
+   "lines": [{"text": "HOW TO PIVOT INTO", "style": "caps"}, {"text": "ABUNDANCE", "style": "big"}, {"text": "out of survival mode", "style": "script"}]},
+  {"type": "header", "text": "1. YOUR NON-NEGOTIABLES", "from": "first write down", "to": "it could be more money"},
+  {"type": "reminder", "app": "NOTES", "title": "My non-negotiables", "from": "it could be more money", "to": "and then get really good",
+   "rows": [
+    {"text": "More money", "at": "more money", "tag": "must-have"},
+    {"text": "Flexibility", "at": "flexibility", "tag": "must-have"},
+    {"text": "Fully remote", "at": "fully remote", "tag": "must-have"}]},
+  {"type": "header", "text": "2. DEVELOP YOURSELF", "from": "and then get really good", "to": "the next thing i will focus on"},
+  {"type": "header", "text": "3. POSITION YOUR LANGUAGE", "from": "the next thing i will focus on", "to": "one how can you improve"},
+  {"type": "reminder", "app": "NOTES", "title": "Tell the story", "from": "one how can you improve", "to": "those are all valuable",
+   "rows": [
+    {"text": "Improve the process", "at": "how can you improve", "tag": "step 1"},
+    {"text": "Automate it", "at": "how can you automate", "tag": "step 2"},
+    {"text": "Tell the story", "at": "tell that story", "tag": "step 3"}]},
+  {"type": "header", "text": "KNOW YOUR WORTH", "from": "know that you are worthy", "to": "know that the move"},
+  {"type": "cta", "from": {"phrase": "prepare you for the next step", "edge": "start"},
+   "lines": ["follow for part 2:", "for my believers"]}
+ ]
+}

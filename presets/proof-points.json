@@ -1,0 +1,92 @@
+{
+ "name": "proof-points",
+ "about": "Learned from a creator 'how to' Reel: a 3-tier hook at the top for the first ~7 s (bold caps / huge colour line / handwritten line), numbered section headers in bold caps held at the top over each point, white UI cards that pop in as proof while the list is spoken, clean white sentence-case captions low-centre, near-static framing, bright natural grade, a short follow CTA at the top at the end. On brand: sage replaces the reference's green, gold only on the big hook word, Allura for the handwritten line, cream captions.",
+ "zoom": [
+  1.0,
+  1.04,
+  1.1
+ ],
+ "grade": "eq=contrast=1.04:saturation=1.05:gamma=1.0:brightness=0.01,colorbalance=rm=0.01:bm=-0.015",
+ "captions": {
+  "y": 1370,
+  "max_words": 3,
+  "stroke": 0,
+  "pop": false
+ },
+ "layout": {
+  "top": 190,
+  "header_top": 250,
+  "card_top": 215
+ },
+ "colors": {
+  "accent": "#D4B160",
+  "big": "#D4B160",
+  "ink": "#F7F1E6",
+  "caption": "#F7F1E6",
+  "highlight": "#F7F1E6",
+  "stroke": "rgba(0,0,0,0)",
+  "header": "#C9D6BE",
+  "hbg": "transparent",
+  "hpad": "0",
+  "hshadow": "0 2px 0 rgba(0,0,0,.25),0 6px 22px rgba(0,0,0,.45)",
+  "shadow": "0 2px 0 rgba(0,0,0,.25),0 6px 22px rgba(0,0,0,.45)",
+  "icon": "#1F3A2E",
+  "icon2": "#1F3A2E",
+  "tagbg": "#E3EADD",
+  "tagink": "#1F3A2E",
+  "paper": "#F7F1E6",
+  "paperink": "#1F3A2E",
+  "paperaccent": "#9C7A2C",
+  "panel": "transparent",
+  "panelr": "0",
+  "panelpad": "0"
+ },
+ "fonts": {
+  "display": "800 92px/1 Mont",
+  "big": "900 132px/1.02 Mont",
+  "script": "400 104px/1 Allura",
+  "serif": "italic 500 70px/1.1 Play",
+  "caption": "700 52px/1.15 Mont",
+  "header": "800 58px/1.05 Mont",
+  "ui": "Inter",
+  "callout": "900 205px/1 Mont",
+  "paper_title": "italic 500 120px/1 Play",
+  "paper_title2": "700 150px/.9 Caveat",
+  "paper_text": "700 60px/1.12 Caveat",
+  "cta1": "700 46px/1.2 Mont",
+  "cta2": "700 46px/1.2 Mont"
+ },
+ "font_files": [
+  {
+   "family": "Mont",
+   "weight": 700,
+   "file": "montserrat-latin-700-normal.woff2"
+  },
+  {
+   "family": "Mont",
+   "weight": 800,
+   "file": "montserrat-latin-800-normal.woff2"
+  },
+  {
+   "family": "Mont",
+   "weight": 900,
+   "file": "montserrat-latin-900-normal.woff2"
+  },
+  {
+   "family": "Allura",
+   "weight": 400,
+   "file": "allura-latin-400-normal.woff2"
+  },
+  {
+   "family": "Inter",
+   "weight": 600,
+   "file": "inter-latin-600-normal.woff2"
+  },
+  {
+   "family": "Inter",
+   "weight": 800,
+   "file": "inter-latin-800-normal.woff2"
+  }
+ ],
+ "extra_css": ".hk.caps,.hdr span{letter-spacing:-1px}.hk.big{letter-spacing:-3px}.panel{max-width:none}.hk.script{transform:rotate(-2deg);margin-top:0}.cap{text-shadow:0 2px 0 rgba(0,0,0,.2),0 4px 16px rgba(0,0,0,.45)}.cta1,.cta2{color:#C9D6BE}.cta2{margin-top:4px}.card{border-radius:30px}.ctitle{color:#1F3A2E}"
+}
